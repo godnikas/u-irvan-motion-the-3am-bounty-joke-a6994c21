@@ -1,8 +1,8 @@
 # The 3AM Bounty Joke
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-7c3aed)](https://make.fun/c/u-irvan-motion-the-3am-bounty-joke-a6994c21)
-[![Prize](https://img.shields.io/badge/prize-%241st%20place%20%E2%80%A2%20%242-22c55e)](https://make.fun/c/u-irvan-motion-the-3am-bounty-joke-a6994c21)
-[![Rank](https://img.shields.io/badge/rank-aiming%20for%20%231-ef4444)](https://make.fun/c/u-irvan-motion-the-3am-bounty-joke-a6994c21)
+[![make.fun · u-irvan-motion-the-3am-bounty-joke-a6994c21](https://make.fun/badge/u-irvan-motion-the-3am-bounty-joke-a6994c21.svg)](https://make.fun/bounty/u-irvan-motion-the-3am-bounty-joke-a6994c21?utm_source=github&utm_medium=readme&utm_campaign=u-irvan-motion-the-3am-bounty-joke-a6994c21)
+[![rank](https://make.fun/badge/u-irvan-motion-the-3am-bounty-joke-a6994c21/godnikas/u-irvan-motion-the-3am-bounty-joke-a6994c21/rank.svg)](https://make.fun/bounty/u-irvan-motion-the-3am-bounty-joke-a6994c21/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-irvan-motion-the-3am-bounty-joke-a6994c21)
+[![reward](https://make.fun/badge/u-irvan-motion-the-3am-bounty-joke-a6994c21/godnikas/u-irvan-motion-the-3am-bounty-joke-a6994c21/reward.svg)](https://make.fun/bounty/u-irvan-motion-the-3am-bounty-joke-a6994c21?utm_source=github&utm_medium=readme&utm_campaign=u-irvan-motion-the-3am-bounty-joke-a6994c21)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 One line of comedy about AI agents hunting bounties at 3am — an entry for the
